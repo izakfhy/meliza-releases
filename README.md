@@ -12,9 +12,9 @@
 <p align="center">
   <a href="https://github.com/izakfhy/meliza-releases/releases/latest"><b>⬇️ Download for Windows</b></a>
   &nbsp;·&nbsp;
-  <a href="https://dn5ut9ihlmx6t.cloudfront.net/"><b>🌐 Website</b></a>
+  <a href="https://meliza-web.onrender.com/"><b>🌐 Website</b></a>
   &nbsp;·&nbsp;
-  <a href="https://dn5ut9ihlmx6t.cloudfront.net/release-notes.html">Release notes</a>
+  <a href="https://meliza-web.onrender.com/release-notes.html">Release notes</a>
 </p>
 
 <p align="center">
